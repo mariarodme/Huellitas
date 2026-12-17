@@ -383,3 +383,71 @@ body:not(.auth-pending) main :is(button,summary):focus-visible,body:not(.auth-pe
 
 body:not(.auth-pending) main #content button:disabled:not(.calendar-day):not([data-pet-tab]),body:not(.auth-pending) #modal .dialog button:disabled{background:#e3e9e5!important;color:#42584c!important;border-color:#c8d6cd!important;opacity:1!important;cursor:not-allowed}
 body:not(.auth-pending) main #content .appearance-preview button:not(.calendar-day):not([data-pet-tab]){background:var(--user-accentColor,#b76e75)!important}
+
+/* v119: veterinary practice workspace — navigation, title hierarchy and uniform panels. */
+#clinic-sidebar,.clinic-page-header{display:none}
+body:not(.auth-pending)>.hero{display:none!important}
+body:not(.auth-pending)>.hero:has(.hero-family-ready){display:none!important}
+body:not(.auth-pending)[data-current-page="inicio"]>.hero:has(.hero-family-ready){display:none!important}
+body:not(.auth-pending) main:before,body:not(.auth-pending) main:after,body:not(.auth-pending) main .cards .card:after{display:none!important;content:none!important}
+body:not(.auth-pending) main #heading.hs-page-heading{display:none!important}
+body:not(.auth-pending) main #clinic-page-header{display:flex!important;align-items:center;justify-content:space-between;gap:12px;margin:0 0 22px!important;padding:0!important}
+body:not(.auth-pending) main #clinic-page-title{font-size:clamp(26px,3vw,36px)!important;line-height:1.2!important;letter-spacing:-.035em!important;font-weight:750!important;color:#203e32!important;margin:0!important}
+body:not(.auth-pending) .hs-header{background:#fff!important;border-bottom:1px solid #d4e0d8!important;box-shadow:0 1px 6px #203e320a!important}
+body:not(.auth-pending) .hs-header-inner{max-width:none!important;min-height:64px!important;padding:8px 22px!important}
+body:not(.auth-pending) .hs-brand{font-weight:800!important;letter-spacing:-.04em!important;color:#1c4733!important}
+body:not(.auth-pending) .hs-brand-mark{background:#e2f0e8!important;color:#245b3e!important}
+body:not(.auth-pending) .hs-header .hs-desktop-links>.hs-link.is-active{background:#e2f0e7!important;color:#1e4b31!important}
+body:not(.auth-pending) main{padding-top:24px!important;background:transparent!important}
+body:not(.auth-pending) #content>section{margin-block:18px!important}
+body:not(.auth-pending) #content :is(.card,.home-pet-card,.home-quick,.home-tasks,.home-activity,.health-summary,.medicine-panel,.emergency-card,.weight-pet,.pet-profile-hero,.settings-group,.home-fold){border:1px solid #d7e2db!important;background:#fff!important;border-radius:12px!important;box-shadow:0 2px 10px #243f3107!important}
+body:not(.auth-pending) #content :is(.card,.home-pet-card,.home-tasks,.home-activity,.health-summary,.medicine-panel,.emergency-card,.weight-pet){padding:clamp(16px,2.3vw,24px)!important}
+body:not(.auth-pending) #content :is(.card>h3,.weight-pet h3,.home-section-heading h2,.home-tasks h2,.home-activity h2,.health-summary h3,.medicine-panel h3,.emergency-card h3){font-weight:700!important;letter-spacing:-.02em!important;line-height:1.28!important}
+body:not(.auth-pending) #content .home-next-care{background:#fff!important;border:1px solid #c5ddcd!important;border-left:4px solid #348057!important;border-radius:12px!important}
+body:not(.auth-pending) #content .home-next-care h2{font-size:clamp(21px,2.5vw,26px)!important}
+body:not(.auth-pending) #content .clinic-stats button{border-radius:12px!important;min-height:112px!important}
+body:not(.auth-pending) #content .clinic-stats button small{font-size:14px!important}
+body:not(.auth-pending) #content .home-pet-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body:not(.auth-pending) #content .home-pet-card .home-pet-avatar{width:74px!important;height:74px!important;flex-basis:74px!important}
+body:not(.auth-pending) #content .home-pet-card .home-pet-top{gap:12px!important}
+body:not(.auth-pending) #content .home-pet-card .home-pet-top h3{font-size:20px!important}
+body:not(.auth-pending) #content .home-pet-card .home-pet-actions button{width:100%!important}
+body:not(.auth-pending) #content :is(.record-filters,.clinic-search,.clinic-history-filter){border:1px solid #d7e2db!important;background:#fff!important;border-radius:12px!important;padding:16px!important}
+body:not(.auth-pending) #content .record-filters{margin:0 0 14px!important}
+body:not(.auth-pending) #content .clinic-record-grid{max-width:100%!important}
+body:not(.auth-pending) #content .clinical-notes{max-width:95ch!important}
+body:not(.auth-pending) #content .clinical-notes h4{background:#eaf2ed!important;border-left:3px solid #347348!important;border-radius:4px!important;font-size:14px!important}
+body:not(.auth-pending) #content .clinical-notes p,body:not(.auth-pending) #content .clinical-notes li{font-size:clamp(15px,1.1vw,16px)!important}
+body:not(.auth-pending) #content :is(.health-summary-grid article,.expense-pets>div,.weight-stats,.clinic-type){border-radius:9px!important;background:#eaf3ed!important;color:#244b35!important}
+body:not(.auth-pending) #content .pet-profile-hero{margin:12px 0 18px!important}
+body:not(.auth-pending) #content .pet-tabs{margin:12px 0 18px!important;border-radius:10px!important}
+body:not(.auth-pending) #content .pet-profile-fact{border-radius:10px!important}
+body:not(.auth-pending) #content .pet-history-entry{padding-bottom:20px!important}
+body:not(.auth-pending) #content .calendar-toolbar{border-radius:10px!important;border:1px solid #d7e2db!important}
+body:not(.auth-pending) #content .calendar-grid{padding:12px!important;border:1px solid #d7e2db!important;border-radius:12px!important;background:#fff!important}
+body:not(.auth-pending) #content .calendar-day{border-radius:8px!important}
+body:not(.auth-pending) #content .calendar-selected{background:#fff!important;border:1px solid #d7e2db!important;border-radius:12px!important}
+body:not(.auth-pending) #modal .dialog{background:#fff!important;border-radius:14px!important}
+body:not(.auth-pending) #modal .dialog .actions{background:#fff!important}
+body:not(.auth-pending) :is(main,.dialog) :is(input,select,textarea){border-radius:9px!important}
+body:not(.auth-pending) #content button:not(.calendar-day):not([data-pet-tab]),body:not(.auth-pending) #modal .dialog button{border-radius:9px!important}
+body:not(.auth-pending) #content .clinic-stats button:not(.calendar-day):not([data-pet-tab]){border-radius:12px!important}
+body:not(.auth-pending) #huellitas-sync-bar{border-radius:9px!important;margin-bottom:18px!important;background:#e8f4eb!important;border-color:#cce3d3!important}
+@media(min-width:1050px){
+ body:not(.auth-pending) #clinic-sidebar{display:block!important;position:fixed;top:var(--clinic-header-height,68px);left:0;bottom:0;width:230px;overflow-y:auto;overscroll-behavior:contain;background:#fff;border-right:1px solid #d8e3dc;z-index:100;scrollbar-width:thin}
+ body:not(.auth-pending) #clinic-sidebar .clinic-side-nav{display:block!important;margin:0!important;padding:16px 12px 24px!important;overflow:visible!important}
+ body:not(.auth-pending) #clinic-sidebar .clinic-side-group{margin:0 0 16px;padding:0}
+ body:not(.auth-pending) #clinic-sidebar .clinic-side-group h2{font-family:inherit!important;font-size:12px!important;font-weight:700!important;color:#52685a!important;margin:0 10px 6px!important;line-height:1.5!important;letter-spacing:0!important}
+ body:not(.auth-pending) #clinic-sidebar button{display:flex!important;align-items:center;justify-content:flex-start;gap:9px;width:100%;min-width:0;min-height:39px;margin:2px 0;padding:9px 11px!important;font-family:inherit!important;font-size:14px!important;line-height:1.35!important;font-weight:600!important;text-align:left!important;white-space:normal!important;background:transparent!important;border:1px solid transparent!important;border-radius:8px!important;color:#314b3b!important;box-shadow:none!important;transform:none!important}
+ body:not(.auth-pending) #clinic-sidebar button .hu-icon{margin:0!important;width:18px;height:18px;min-width:18px;color:inherit}
+ body:not(.auth-pending) #clinic-sidebar button:hover{background:#eef4ef!important;color:#1d4931!important}
+ body:not(.auth-pending) #clinic-sidebar button.is-active{background:#e1f0e6!important;border-color:#c6dfcc!important;color:#1d4e31!important;font-weight:750!important}
+ body:not(.auth-pending) #clinic-sidebar button:focus-visible{outline:3px solid #41835d;outline-offset:1px}
+ body:not(.auth-pending) #hs-desktop-links{display:none!important}
+ body:not(.auth-pending) main{width:calc(100% - 230px)!important;max-width:1500px!important;margin:0 0 0 230px!important;padding:25px clamp(20px,3vw,40px) 100px!important}
+ body:not(.auth-pending) .hs-header-inner{min-height:65px!important}
+ body:not(.auth-pending) #content .clinic-stats{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+}
+@media(min-width:1050px) and (max-width:1230px){body:not(.auth-pending) #content .clinic-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}body:not(.auth-pending) #content .home-pet-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:1049px){body:not(.auth-pending) #clinic-sidebar{display:none!important}body:not(.auth-pending) main{margin:0 auto!important;width:100%!important}}
+@media(max-width:650px){body:not(.auth-pending) .hs-header-inner{padding:5px 12px!important;min-height:58px!important}body:not(.auth-pending) main #clinic-page-header{margin-bottom:15px!important}body:not(.auth-pending) main #clinic-page-title{font-size:26px!important}body:not(.auth-pending) #content .home-pet-grid{grid-template-columns:minmax(0,1fr)!important}body:not(.auth-pending) #content .clinical-notes :is(p,li){font-size:16px!important}body:not(.auth-pending) #content .clinic-stats button{min-height:90px!important}body:not(.auth-pending) #content .card{padding:16px!important}body:not(.auth-pending) #content .calendar-grid{padding:5px!important}}
