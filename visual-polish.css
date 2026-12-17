@@ -211,3 +211,23 @@ body:not(.auth-pending) .pet-edit-dialog .actions{padding-bottom:max(4px,env(saf
  body:not(.auth-pending) .pet-edit-dialog .pet-edit-long{font-size:16px!important;max-height:300px}
  body:not(.auth-pending) .pet-edit-dialog :is(textarea[name="condiciones"],textarea[name="tratamiento"]){min-height:180px}
 }
+
+/* v115: legible clinical records in Salud and in the pet's history. */
+body:not(.auth-pending) .medical-record>h3{font-size:clamp(19px,2.3vw,24px)!important;line-height:1.3!important;margin:0 0 10px!important}
+body:not(.auth-pending) .medical-record>h3+p{font-size:14px!important;font-weight:600;color:#617565!important;margin:0 0 22px!important}
+.clinical-notes{min-width:0;max-width:92ch;color:inherit;font-size:clamp(14px,1.5vw,16px);line-height:1.7;overflow-wrap:anywhere}
+body:not(.auth-pending) .clinical-notes p{margin:0 0 12px!important;line-height:1.7!important;font-size:inherit!important}
+body:not(.auth-pending) .clinical-notes h4{margin:24px 0 12px!important;padding:10px 13px!important;border-left:3px solid #71977d;border-radius:6px;background:#edf4ed;color:#365e49!important;font-size:14px!important;font-weight:700!important;line-height:1.4!important;letter-spacing:.015em!important}
+.clinical-notes h4:first-child{margin-top:0!important}
+.clinical-notes :is(ul,ol){margin:0 0 14px;padding-inline-start:24px}
+.clinical-notes li{padding-inline-start:3px;margin-bottom:8px;line-height:1.6;overflow-wrap:anywhere}
+.clinical-notes li:last-child{margin-bottom:0}
+.clinical-notes li::marker{color:#557763;font-weight:600}
+.clinical-notes strong{font-weight:700;color:inherit;display:inline}
+.medical-record>.clinical-notes{margin-bottom:24px}
+.pet-history-detail>.clinical-notes{margin-top:8px}
+@media(max-width:650px){
+ .clinical-notes{font-size:14px;line-height:1.6;max-width:100%}
+ body:not(.auth-pending) .clinical-notes h4{margin-top:20px!important;padding:9px 10px!important;font-size:13px!important}
+ .clinical-notes :is(ul,ol){padding-inline-start:20px}
+}
