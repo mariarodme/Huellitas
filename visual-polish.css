@@ -465,3 +465,21 @@ body:not(.auth-pending) #content .nutrition-entry h3{margin:0!important;font-siz
 body:not(.auth-pending) #content :is(.nutrition-entry,.nutrition-group)[hidden]{display:none!important}
 body:not(.auth-pending) #content .nutrition-entry .clinical-notes p{margin-bottom:5px!important}
 @media(max-width:650px){body:not(.auth-pending) #content .nutrition-group{padding:14px!important}body:not(.auth-pending) #content .nutrition-head{display:grid!important;grid-template-columns:54px minmax(0,1fr);gap:10px!important}.nutrition-head button{grid-column:1/-1;width:100%}.nutrition-photo{width:54px!important;height:54px!important}.nutrition-entry-head{display:block}.nutrition-entry-head small{display:block;margin-top:4px}}
+
+/* v121: food packaging photos, optional exact photo per nutrition record. */
+.nutrition-entry-layout{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:start;min-width:0}
+.nutrition-entry-copy{min-width:0}
+.nutrition-product{margin:0!important;width:100%;max-width:148px;padding:8px;background:#fff;border:1px solid #d7e2db;border-radius:10px;align-self:start;text-align:center;min-width:0}
+.nutrition-product-image{height:145px;display:flex;align-items:center;justify-content:center}
+.nutrition-product-image img{display:block;max-width:100%!important;max-height:100%!important;width:auto!important;height:auto!important;object-fit:contain!important;border-radius:4px}
+.nutrition-product figcaption,.nutrition-product figcaption a{font-size:11px!important;line-height:1.45!important;color:#40594a!important;font-weight:600}
+.nutrition-product figcaption{margin-top:7px}
+.nutrition-product-empty{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;min-height:108px;background:#f3f7f4;color:#355544}
+.nutrition-product-empty span{font-weight:650;font-size:13px}
+.nutrition-product-empty small{font-size:12px!important;line-height:1.4}
+.nutrition-photo-form{padding:12px;margin:14px 0;border:1px solid #d7e2db;border-radius:10px;background:#f6f9f7}
+.nutrition-photo-form h3{font-size:17px!important;margin:0 0 9px!important}
+.nutrition-photo-form .nutrition-product{max-width:166px}
+.nutrition-photo-form input[type=file]{height:auto!important;max-width:100%!important;min-width:0!important}
+@media(max-width:650px){.nutrition-entry-layout{grid-template-columns:108px minmax(0,1fr);gap:12px}.nutrition-product{padding:6px}.nutrition-product-image{height:112px}}
+@media(max-width:440px){.nutrition-entry-layout{grid-template-columns:minmax(0,1fr);gap:12px}.nutrition-product{max-width:140px}.nutrition-product-image{height:130px}}
