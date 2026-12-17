@@ -281,3 +281,17 @@ body:not(.auth-pending) .weight-pet .weight-stats{background:#f0f5f2!important;b
 @media(max-width:520px){body:not(.auth-pending) main{padding-top:18px!important}.clinic-filter-grid{grid-template-columns:minmax(0,1fr)}.clinic-filter-grid>label:first-child{grid-column:auto}.clinic-history-filter{grid-template-columns:minmax(0,1fr)}.clinic-result{grid-template-columns:minmax(0,1fr);gap:10px}.clinic-result>button{justify-self:start}.clinic-stats button{padding:12px!important}.clinic-stats button strong{font-size:23px!important}.clinic-stats button small{line-height:1.25}.clinic-links{flex-wrap:nowrap;overflow:auto;padding-bottom:6px}.clinic-links button{flex:none;white-space:nowrap!important}.expense-heading{align-items:flex-start;flex-direction:column}.expense-heading label{width:100%;max-width:none}.expense-pets{grid-template-columns:1fr}.clinic-metadata{grid-template-columns:1fr}body:not(.auth-pending) .pet-profile-hero{grid-template-columns:80px minmax(0,1fr)!important;gap:12px!important;padding:14px!important}body:not(.auth-pending) .pet-profile-portrait{align-self:start}body:not(.auth-pending) .pet-profile-facts{grid-template-columns:1fr!important}body:not(.auth-pending) .pet-profile-summary h2{font-size:25px!important}}
 
 .clinic-preview>.form-fields{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 4px 16px}
+
+/* v117: contrast and stronger selectors against legacy styling. */
+body:not(.auth-pending) main #content .clinic-stats button:not(.calendar-day):not([data-pet-tab]){background:#fff!important;color:#254a3c!important;border:1px solid #cfded6!important;box-shadow:0 3px 12px #234b3410!important}
+body:not(.auth-pending) main #content .clinic-stats button small{color:#486358!important;font-weight:650!important}
+body:not(.auth-pending) main #content .clinic-stats button strong{color:#234b39!important}
+body:not(.auth-pending) main #content .clinic-stats button span{color:#28634a!important}
+body:not(.auth-pending) main #content .clinic-stats button:hover{background:#edf5f0!important}
+body:not(.auth-pending) main #content .clinic-links button.secondary:not(.calendar-day):not([data-pet-tab]){background:white!important;color:#305b49!important;border:1px solid #cfded6!important}
+body:not(.auth-pending) main #content .clinic-links button[aria-current=page]:not(.calendar-day):not([data-pet-tab]){background:#315d49!important;color:white!important}
+body:not(.auth-pending)[data-current-page="inicio"] .hero:has(.hero-family-ready){padding-block:14px!important;gap:18px!important;border-radius:0!important}
+body:not(.auth-pending)[data-current-page="inicio"] .hero:has(.hero-family-ready) .art.hero-family-ready{max-width:300px!important;gap:9px!important}
+body:not(.auth-pending) main #heading.hs-page-heading{display:block!important;position:static!important;clip:auto!important;clip-path:none!important;width:auto!important;height:auto!important;opacity:1!important;overflow:visible!important;margin:0 0 16px!important;color:#284b3d!important}
+body:not(.auth-pending) main #heading.hs-page-heading:empty{display:none!important}
+@media(max-width:650px){body:not(.auth-pending)[data-current-page="inicio"] .hero:has(.hero-family-ready){padding-block:12px!important;gap:10px!important}body:not(.auth-pending)[data-current-page="inicio"] .hero:has(.hero-family-ready) .art.hero-family-ready{max-width:240px!important}}
