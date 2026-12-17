@@ -451,3 +451,17 @@ body:not(.auth-pending) #huellitas-sync-bar{border-radius:9px!important;margin-b
 @media(min-width:1050px) and (max-width:1230px){body:not(.auth-pending) #content .clinic-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}body:not(.auth-pending) #content .home-pet-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:1049px){body:not(.auth-pending) #clinic-sidebar{display:none!important}body:not(.auth-pending) main{margin:0 auto!important;width:100%!important}}
 @media(max-width:650px){body:not(.auth-pending) .hs-header-inner{padding:5px 12px!important;min-height:58px!important}body:not(.auth-pending) main #clinic-page-header{margin-bottom:15px!important}body:not(.auth-pending) main #clinic-page-title{font-size:26px!important}body:not(.auth-pending) #content .home-pet-grid{grid-template-columns:minmax(0,1fr)!important}body:not(.auth-pending) #content .clinical-notes :is(p,li){font-size:16px!important}body:not(.auth-pending) #content .clinic-stats button{min-height:90px!important}body:not(.auth-pending) #content .card{padding:16px!important}body:not(.auth-pending) #content .calendar-grid{padding:5px!important}}
+
+/* v120: nutrition records, grouped by pet without static templates. */
+body:not(.auth-pending) #content .nutrition-group{margin:0 0 16px!important;padding:20px!important}
+body:not(.auth-pending) #content .nutrition-head{display:flex!important;align-items:center;justify-content:flex-start;gap:14px;background:transparent!important;padding:0 0 14px!important;margin:0!important;border:0!important;border-bottom:1px solid #d7e2db!important;box-shadow:none!important;min-width:0}
+.nutrition-head>div{min-width:0;flex:1}.nutrition-head h2{margin:0 0 4px!important;font-size:23px!important;line-height:1.2!important}
+.nutrition-photo{height:62px!important;width:62px!important;flex:none;object-fit:cover;border-radius:12px!important}.nutrition-placeholder{display:grid;place-items:center;background:#eaf3ed}
+body:not(.auth-pending) #content .nutrition-entry{min-width:0;border-bottom:1px solid #d7e2db;padding:16px 0!important}
+body:not(.auth-pending) #content .nutrition-entry:last-child{border-bottom:0;padding-bottom:0!important}
+.nutrition-entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+body:not(.auth-pending) #content .nutrition-entry h3{margin:0!important;font-size:18px!important;line-height:1.4!important}
+.nutrition-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+body:not(.auth-pending) #content :is(.nutrition-entry,.nutrition-group)[hidden]{display:none!important}
+body:not(.auth-pending) #content .nutrition-entry .clinical-notes p{margin-bottom:5px!important}
+@media(max-width:650px){body:not(.auth-pending) #content .nutrition-group{padding:14px!important}body:not(.auth-pending) #content .nutrition-head{display:grid!important;grid-template-columns:54px minmax(0,1fr);gap:10px!important}.nutrition-head button{grid-column:1/-1;width:100%}.nutrition-photo{width:54px!important;height:54px!important}.nutrition-entry-head{display:block}.nutrition-entry-head small{display:block;margin-top:4px}}
