@@ -89,8 +89,8 @@ function expensesSummary(){
 
 
 const foodPhotos={
- cat:{url:'https://www.todomascotascr.com/16406-large_default/nutrisource-cat-kitten-chicken-rice.jpg',source:'https://www.todomascotascr.com/gatos/777-nutrisource-cat-kitten-chicken-rice.html',label:'NutriSource Cat & Kitten Chicken & Rice'},
- dog:{url:'https://www.todomascotascr.com/11467-large_default/nutrisource-lamb-meal-rice.jpg',source:'https://www.todomascotascr.com/our-shop/133-nutrisource-lamb-meal-rice.html',label:'NutriSource Lamb Meal & Rice'}
+ cat:{url:'https://coqueticos.com/cdn/shop/files/ns-cat-and-kitten-chicken-and-rice-cat-food-0_2cb5fa1e-0dd5-43b0-b422-71fd534836a5.jpg?v=1795802301&width=3840',source:'https://coqueticos.com/products/nutrisource-cat-pollo-4lb?variant=68072670822676',label:'NutriSource Cat & Kitten Chicken & Rice'},
+ dog:{url:'https://coqueticos.com/cdn/shop/files/ns-lamb-meal-and-rice-dog-food-0_3ae8ebf6-b785-4ed0-a552-a075a20427fd.jpg?v=1795802450&width=3840',source:'https://coqueticos.com/products/nutrisource-cordero-rp-26l?variant=68072680128788',label:'NutriSource Lamb Meal & Rice'}
 };
 function foodPhoto(x){
  const uploaded=typeof x.foto==='string'&&/^data:image\/(?:jpeg|png|webp);base64,/i.test(x.foto);
