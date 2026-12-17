@@ -231,3 +231,53 @@ body:not(.auth-pending) .clinical-notes h4{margin:24px 0 12px!important;padding:
  body:not(.auth-pending) .clinical-notes h4{margin-top:20px!important;padding:9px 10px!important;font-size:13px!important}
  .clinical-notes :is(ul,ol){padding-inline-start:20px}
 }
+
+/* v116: clinical portal — shared visual hierarchy, easy retrieval, compact workspace. */
+body:not(.auth-pending){background:#f3f6f5!important}
+body:not(.auth-pending) .hs-header{background:#fff!important;border-bottom:1px solid #dce6e1!important;box-shadow:0 2px 8px #193c3010!important}
+body:not(.auth-pending) .hs-brand-mark{background:#e3f0ea!important}
+body:not(.auth-pending) .hs-desktop-links .is-active{background:#e2f0e9!important;color:#215744!important}
+body:not(.auth-pending) main{max-width:1240px!important;padding-top:24px!important;padding-inline:clamp(16px,3vw,32px)!important}
+body:not(.auth-pending) main>.hs-page-heading{display:block!important;font-size:clamp(25px,3vw,34px)!important;margin:0 0 16px!important;line-height:1.25!important;color:var(--user-titleColor,#254a3c)!important}
+body:not(.auth-pending) main>.hs-page-subtitle{display:none!important}
+body:not(.auth-pending)[data-current-page="inicio"] .hero{display:none!important}
+body:not(.auth-pending) :is(.card,.home-pet-card,.home-quick,.home-activity,.home-tasks,.pet-profile-hero,.weight-pet,.health-summary,.medicine-panel,.emergency-card){border:1px solid #dce6e1!important;border-radius:16px!important;box-shadow:0 3px 12px #244d3c09!important;background:#fff!important}
+body:not(.auth-pending) main .card:before,body:not(.auth-pending) main .card:after,body:not(.auth-pending) main .home-pet-card:after,body:not(.auth-pending) main #huellitas-sync-bar:after{display:none!important;content:none!important}
+body:not(.auth-pending) .clinic-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 18px}
+body:not(.auth-pending) main .clinic-stats button{display:flex;flex-direction:column;align-items:flex-start;gap:7px;background:#fff!important;color:#254a3c!important;border:1px solid #dce6e1!important;padding:18px!important;text-align:left;min-width:0;border-radius:15px!important}
+.clinic-stats button small{font-weight:600}.clinic-stats button strong{font-size:clamp(23px,3vw,30px);line-height:1.1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;max-width:100%}.clinic-stats button span{font-size:13px;color:#39725b}
+.clinic-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0}
+body:not(.auth-pending) main .clinic-links button{background:white!important;color:#305b49!important;border:1px solid #d4e4db!important;min-height:42px!important;border-radius:10px!important}
+body:not(.auth-pending) main .clinic-links button[aria-current=page]{background:#315d49!important;color:#fff!important}
+body:not(.auth-pending) .home-next-care{border-radius:16px!important;padding:22px!important;background:#e5f2eb!important}
+body:not(.auth-pending) .home-pet-card .home-pet-avatar{width:78px!important;height:78px!important;flex-basis:78px!important;border-radius:14px!important}
+body:not(.auth-pending) .home-pet-grid{gap:16px!important}
+body:not(.auth-pending) .pet-profile-hero{grid-template-columns:minmax(100px,150px) minmax(0,1fr)!important;gap:24px!important;padding:22px!important}
+body:not(.auth-pending) .pet-profile-portrait{max-width:150px!important;width:100%!important;aspect-ratio:1!important;border-radius:16px!important;overflow:hidden!important}
+body:not(.auth-pending) .pet-profile-portrait img{width:100%!important;height:100%!important;object-fit:cover!important}
+body:not(.auth-pending) .pet-profile-summary h2{font-size:clamp(27px,4vw,37px)!important}
+body:not(.auth-pending) .pet-profile-kicker{display:none!important}
+body:not(.auth-pending) .pet-tabs{margin:16px 0!important;background:#e7efeb!important;border-radius:12px!important}
+body:not(.auth-pending) .pet-tabs button[aria-selected=true]{background:#fff!important;color:#245b46!important;border-color:#c8ddd0!important}
+body:not(.auth-pending) .pet-profile-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+body:not(.auth-pending) .pet-profile-fact{background:#fff!important;border:1px solid #dce6e1!important;border-radius:14px!important;padding:16px!important}
+body:not(.auth-pending) .pet-profile-fact:is(.pet-profile-fact-2,.pet-profile-fact-4){grid-column:1/-1}
+body:not(.auth-pending) .pet-profile-fact .clinical-notes{font-size:inherit!important}
+body:not(.auth-pending) .clinic-record-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+body:not(.auth-pending) :is(.record-result,.pet-history-entry)[hidden]{display:none!important}
+body:not(.auth-pending) .medical-record{padding:clamp(18px,3vw,28px)!important}
+body:not(.auth-pending) .clinical-notes{max-width:100%;line-height:1.65}
+body:not(.auth-pending) .clinical-notes h4{background:#edf4f0!important;color:#275541!important}
+body:not(.auth-pending) .record-filters{background:#fff!important;border:1px solid #dce6e1!important;border-radius:14px!important;padding:16px!important}
+.clinic-filter-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:end}.clinic-filter-grid label{margin:0!important;font-weight:600;font-size:14px;min-width:0}.clinic-filter-grid :is(input,select){margin-top:7px;width:100%;min-width:0;background:#fff!important}
+.clinic-history-filter{grid-template-columns:minmax(0,2fr) minmax(0,1fr);border-block:1px solid #dce6e1;padding:14px 0;margin:16px 0}.clinic-history-filter .clinic-count{grid-column:1/-1;margin:0!important}
+body:not(.auth-pending) .clinic-count{color:#597266!important;font-size:13px!important;margin:12px 0!important;font-weight:600}
+.clinic-result{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-top:1px solid #e1e9e4}.clinic-result h3{margin:5px 0!important;font-size:18px!important;line-height:1.35}.clinic-result p{margin:6px 0 0!important;line-height:1.5;font-size:14px!important}.clinic-type{display:inline-block;font-size:12px!important;color:#2c634c!important;font-weight:700;background:#e8f2ed;padding:3px 9px;border-radius:6px}
+body:not(.auth-pending) .dialog.clinic-preview{width:min(840px,100%)!important}.clinic-metadata{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.clinic-metadata>div{padding:12px;background:#edf4f0;border-radius:10px}.clinic-metadata dt{font-size:13px;color:#526c5f}.clinic-metadata dd{margin:3px 0 0;font-weight:600;overflow-wrap:anywhere}
+.expense-heading{display:flex;align-items:center;justify-content:space-between;gap:20px}.expense-heading h3{margin:0 0 6px!important}.expense-heading small,.expense-total{display:block}.expense-total{font-size:clamp(26px,4vw,40px);letter-spacing:-.035em;color:#23553f}.expense-heading label{max-width:220px;margin:0!important}.expense-pets{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:18px}.expense-pets>div{display:grid;gap:4px;padding:14px;background:#edf4f0;border:1px solid #dde8e0;border-radius:11px}.expense-record-amount{display:block;color:#225b43;font-size:23px;margin:12px 0}
+body:not(.auth-pending) .calendar-grid{gap:6px!important}.calendar-toolbar-easy{border-radius:14px!important;background:#fff!important;padding:12px!important}
+body:not(.auth-pending) .weight-pet .weight-stats{background:#f0f5f2!important;border-radius:12px!important}
+@media(max-width:850px){body:not(.auth-pending) .clinic-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.clinic-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.clinic-filter-grid>label:first-child{grid-column:1/-1}}
+@media(max-width:520px){body:not(.auth-pending) main{padding-top:18px!important}.clinic-filter-grid{grid-template-columns:minmax(0,1fr)}.clinic-filter-grid>label:first-child{grid-column:auto}.clinic-history-filter{grid-template-columns:minmax(0,1fr)}.clinic-result{grid-template-columns:minmax(0,1fr);gap:10px}.clinic-result>button{justify-self:start}.clinic-stats button{padding:12px!important}.clinic-stats button strong{font-size:23px!important}.clinic-stats button small{line-height:1.25}.clinic-links{flex-wrap:nowrap;overflow:auto;padding-bottom:6px}.clinic-links button{flex:none;white-space:nowrap!important}.expense-heading{align-items:flex-start;flex-direction:column}.expense-heading label{width:100%;max-width:none}.expense-pets{grid-template-columns:1fr}.clinic-metadata{grid-template-columns:1fr}body:not(.auth-pending) .pet-profile-hero{grid-template-columns:80px minmax(0,1fr)!important;gap:12px!important;padding:14px!important}body:not(.auth-pending) .pet-profile-portrait{align-self:start}body:not(.auth-pending) .pet-profile-facts{grid-template-columns:1fr!important}body:not(.auth-pending) .pet-profile-summary h2{font-size:25px!important}}
+
+.clinic-preview>.form-fields{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 4px 16px}
